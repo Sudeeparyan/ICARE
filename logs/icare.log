@@ -1,0 +1,115 @@
+2025-11-08 08:57:53 | INFO | __main__:main | Starting ICARE Multi-Agent System
+2025-11-08 08:57:53 | INFO | __main__:main | Loaded config from D:\NCI_collage\Jobs\work\Implementation\ADK\icare\configs\base.yaml
+2025-11-08 08:57:53 | INFO | __main__:main | Initialized A2A bus
+2025-11-08 08:57:53 | WARNING | __main__:main | Could not load keys from env: A2A_PRIVKEY and A2A_PUBKEY must be set
+2025-11-08 08:57:53 | INFO | __main__:main | Generating temporary keypair
+2025-11-08 08:57:53 | INFO | __main__:main | Initialized SimClient: http://127.0.0.1:7010
+2025-11-08 08:57:53 | INFO | icare.agents.coordinator.agent:__init__ | Coordinator Agent 0 initialized on 127.0.0.1:7100
+2025-11-08 08:57:53 | INFO | icare.agents.perception.agent:__init__ | Perception Agent 1 initialized
+2025-11-08 08:57:53 | INFO | icare.agents.decision.agent:__init__ | Decision Agent 2 initialized
+2025-11-08 08:57:53 | INFO | icare.agents.safety.agent:__init__ | Safety Agent 3 initialized
+2025-11-08 08:57:53 | INFO | __main__:main | Created all agents
+2025-11-08 08:57:53 | INFO | __main__:main | Executing startup runbook...
+2025-11-08 08:57:53 | INFO | icare.agents.coordinator.agent:execute_runbook | Executing runbook: system_startup
+2025-11-08 08:57:53 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Starting runbook execution: system_startup
+2025-11-08 08:57:53 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 1/5: seed_random
+2025-11-08 08:57:53 | INFO | icare.agents.coordinator.runbooks:_step_seed_random | Random seeds set to 42
+2025-11-08 08:57:53 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: seed_random
+2025-11-08 08:57:53 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 2/5: init_a2a_bus
+2025-11-08 08:57:53 | INFO | icare.agents.coordinator.runbooks:_step_init_a2a_bus | Initializing A2A bus
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: init_a2a_bus
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 3/5: start_agents
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:_step_start_agents | Starting all agents
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: start_agents
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 4/5: health_check
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:_step_health_check | Health check: all agents
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: health_check
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 5/5: publish_initial_goal
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.agent:publish_goal | Publishing goal: lane=1, speed=[15.0, 25.0], priority=3
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: publish_initial_goal
+2025-11-08 08:57:54 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Runbook execution complete: system_startup - status=success, completed=5/5
+2025-11-08 08:57:54 | INFO | __main__:main | Startup runbook completed successfully
+2025-11-08 08:58:37 | INFO | __main__:main | Starting ICARE Multi-Agent System
+2025-11-08 08:58:37 | INFO | __main__:main | Loaded config from D:\NCI_collage\Jobs\work\Implementation\ADK\icare\configs\base.yaml
+2025-11-08 08:58:37 | INFO | __main__:main | Initialized A2A bus
+2025-11-08 08:58:37 | WARNING | __main__:main | Could not load keys from env: A2A_PRIVKEY and A2A_PUBKEY must be set
+2025-11-08 08:58:37 | INFO | __main__:main | Generating temporary keypair
+2025-11-08 08:58:37 | INFO | __main__:main | Initialized SimClient: http://127.0.0.1:7010
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.agent:__init__ | Coordinator Agent 0 initialized on 127.0.0.1:7100
+2025-11-08 08:58:37 | INFO | icare.agents.perception.agent:__init__ | Perception Agent 1 initialized
+2025-11-08 08:58:37 | INFO | icare.agents.decision.agent:__init__ | Decision Agent 2 initialized
+2025-11-08 08:58:37 | INFO | icare.agents.safety.agent:__init__ | Safety Agent 3 initialized
+2025-11-08 08:58:37 | INFO | __main__:main | Created all agents
+2025-11-08 08:58:37 | INFO | __main__:main | Executing startup runbook...
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.agent:execute_runbook | Executing runbook: system_startup
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Starting runbook execution: system_startup
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 1/5: seed_random
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:_step_seed_random | Random seeds set to 42
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: seed_random
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 2/5: init_a2a_bus
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:_step_init_a2a_bus | Initializing A2A bus
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: init_a2a_bus
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 3/5: start_agents
+2025-11-08 08:58:37 | INFO | icare.agents.coordinator.runbooks:_step_start_agents | Starting all agents
+2025-11-08 08:58:38 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: start_agents
+2025-11-08 08:58:38 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 4/5: health_check
+2025-11-08 08:58:38 | INFO | icare.agents.coordinator.runbooks:_step_health_check | Health check: all agents
+2025-11-08 08:58:38 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: health_check
+2025-11-08 08:58:38 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Executing step 5/5: publish_initial_goal
+2025-11-08 08:58:38 | INFO | icare.agents.coordinator.agent:publish_goal | Publishing goal: lane=1, speed=[15.0, 25.0], priority=3
+2025-11-08 08:58:38 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Step completed: publish_initial_goal
+2025-11-08 08:58:38 | INFO | icare.agents.coordinator.runbooks:execute_runbook | Runbook execution complete: system_startup - status=success, completed=5/5
+2025-11-08 08:58:38 | INFO | __main__:main | Startup runbook completed successfully
+2025-11-08 08:58:38 | INFO | icare.libs.a2a.bus:subscribe | Agent 2 subscribed to topic icare.intent.v1
+2025-11-08 08:58:38 | INFO | icare.agents.decision.agent:start | Decision Agent 2 started
+2025-11-08 08:58:38 | INFO | __main__:main | Starting main control loop...
+2025-11-08 08:58:40 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:42 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:44 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:47 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:49 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:51 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:53 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:55 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:57 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:58:59 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:02 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:04 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:06 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:08 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:10 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:12 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:14 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:16 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:19 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:21 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:23 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:25 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:27 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:29 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:31 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:34 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:36 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:38 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:40 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:42 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:44 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:46 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:49 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:51 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:53 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:55 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:57 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 08:59:59 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:01 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:03 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:06 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:08 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:10 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:12 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:14 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:16 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:18 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:21 | ERROR | icare.agents.perception.agent:fetch_and_fuse | Error fetching/fusing state: All connection attempts failed
+2025-11-08 09:00:23 | INFO | icare.agents.coordinator.agent:stop | Coordinator Agent 0 stopping...
+2025-11-08 09:00:23 | INFO | __main__:main | ICARE system stopped

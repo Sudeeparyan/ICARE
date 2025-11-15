@@ -1,0 +1,71 @@
+seed: 42
+runtime:
+  debug: true
+  log_level: INFO
+  otel:
+    enabled: true
+    endpoint: http://localhost:4317
+
+mcp:
+  servers:
+    filesystem:
+      endpoint: http://127.0.0.1:7001
+      token_env: MCP_FS_TOKEN
+    vectorstore:
+      endpoint: http://127.0.0.1:7002
+      token_env: MCP_VS_TOKEN
+    sim:
+      endpoint: http://127.0.0.1:7010
+      token_env: MCP_SIM_TOKEN
+
+agents:
+  principal:
+    model: gemini-2.0-flash-exp
+    bind: 127.0.0.1
+    port: 7200
+  highway_parent:
+    bind: 127.0.0.1
+    port: 7201
+    model: gemini-2.0-flash-exp
+  urban_parent:
+    bind: 127.0.0.1
+    port: 7202
+    model: gemini-2.0-flash-exp
+  emergency_parent:
+    bind: 127.0.0.1
+    port: 7203
+    model: gemini-2.0-flash-exp
+
+# Child agent ports
+children:
+  tracking:
+    port: 7211
+  planning:
+    port: 7212
+  control:
+    port: 7213
+  perception:
+    port: 7214
+  safety:
+    port: 7215
+
+safety:
+  cbf:
+    headway_min_m: 5.0
+    headway_time_s: 1.5
+    max_accel_mps2: 3.0
+    max_decel_mps2: 5.0
+    max_jerk_mps3: 10.0
+    lane_width_m: 3.5
+    lateral_margin_m: 0.5
+
+fallback:
+  qos_loss_threshold: 0.15
+  qos_jitter_threshold_ms: 120
+  health_check_interval_s: 5.0
+
+hierarchy:
+  principal_timeout_ms: 5000
+  parent_timeout_ms: 3000
+  child_timeout_ms: 1000
+  emergency_timeout_ms: 500

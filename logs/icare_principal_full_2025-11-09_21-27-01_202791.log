@@ -1,0 +1,30 @@
+2025-11-09 21:27:06.912 | INFO     | __main__:main:359 | 
+
+
+2025-11-09 21:27:06.912 | INFO     | __main__:main:360 | 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 
+2025-11-09 21:27:06.912 | INFO     | __main__:main:361 | ICARE PRINCIPAL - FULL INTEGRATION DEMO
+2025-11-09 21:27:06.913 | INFO     | __main__:main:362 | Multi-Agent Hierarchical System with A2A and MCP
+2025-11-09 21:27:06.913 | INFO     | __main__:main:363 | 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 
+2025-11-09 21:27:06.914 | INFO     | __main__:main:364 | 
+
+2025-11-09 21:27:06.914 | INFO     | __main__:demo_highway_scenario:69 | ================================================================================
+2025-11-09 21:27:06.914 | INFO     | __main__:demo_highway_scenario:70 | DEMO: Highway Lane Change with A2A Communication
+2025-11-09 21:27:06.915 | INFO     | __main__:demo_highway_scenario:71 | ================================================================================
+2025-11-09 21:27:06.915 | INFO     | icare_principal.parent_agents.highway_parent_a2a:__init__:141 | Highway Parent Agent 100 initialized
+2025-11-09 21:27:06.915 | INFO     | icare_principal.child_agents.tracking_child:__init__:62 | TrackingChildAgent 1001 initialized
+2025-11-09 21:27:06.916 | INFO     | icare_principal.child_agents.planning_child:__init__:60 | PlanningChildAgent 1002 initialized
+2025-11-09 21:27:06.916 | INFO     | icare_principal.child_agents.control_child:__init__:60 | ControlChildAgent 1003 initialized
+2025-11-09 21:27:06.916 | INFO     | icare_principal.parent_agents.highway_parent_a2a:start:150 | Highway Parent starting...
+2025-11-09 21:27:06.916 | INFO     | icare_principal.libs.a2a.bus:subscribe:221 | Agent 100 subscribed to topic principal_commands
+2025-11-09 21:27:06.917 | INFO     | icare_principal.libs.a2a.bus:subscribe:221 | Agent 100 subscribed to topic child_results
+2025-11-09 21:27:06.917 | INFO     | icare_principal.libs.a2a.bus:subscribe:221 | Agent 1001 subscribed to topic task_assignments
+2025-11-09 21:27:06.917 | INFO     | icare_principal.child_agents.tracking_child:start:75 | TrackingChildAgent 1001 started
+2025-11-09 21:27:06.917 | INFO     | icare_principal.libs.a2a.bus:subscribe:221 | Agent 1002 subscribed to topic task_assignments
+2025-11-09 21:27:06.917 | INFO     | icare_principal.child_agents.planning_child:start:70 | PlanningChildAgent 1002 started
+2025-11-09 21:27:06.918 | INFO     | icare_principal.libs.a2a.bus:subscribe:221 | Agent 1003 subscribed to topic task_assignments
+2025-11-09 21:27:06.918 | INFO     | icare_principal.child_agents.control_child:start:70 | ControlChildAgent 1003 started
+2025-11-09 21:27:06.918 | INFO     | __main__:demo_highway_scenario:94 | ✅ Highway Parent Agent started and subscribed to A2A bus
+2025-11-09 21:27:06.918 | INFO     | __main__:demo_highway_scenario:95 | ✅ Child agents started: Tracking (1001), Planning (1002), Control (1003)
+2025-11-09 21:27:06.927 | ERROR    | icare_principal.parent_agents.highway_parent_a2a:_status_reporting_loop:378 | Error in status reporting: 'HierarchicalIntent' object has no attribute 'agent_id'
+2025-11-09 21:27:07.928 | INFO     | __main__:demo_highway_scenario:101 | 
+📨 Principal: Sending lane change command to Highway Parent...

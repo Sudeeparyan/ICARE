@@ -1,0 +1,32 @@
+# ICARE Principal - Hierarchical Multi-Agent System
+# Python 3.11+ required
+
+# Core dependencies
+google-genai>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+httpx>=0.25.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+protobuf>=4.25.0
+PyNaCl>=1.5.0
+numpy>=1.24.0
+scipy>=1.11.0
+osqp>=0.6.3
+loguru>=0.7.0
+opentelemetry-api>=1.21.0
+opentelemetry-sdk>=1.21.0
+opentelemetry-exporter-otlp>=1.21.0
+pyyaml>=6.0.1
+msgpack>=1.0.7
+python-dotenv>=1.0.0
+
+# Development dependencies
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+hypothesis>=6.92.0
+ruff>=0.1.0
+mypy>=1.7.0
+types-PyYAML
+types-protobuf

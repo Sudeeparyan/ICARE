@@ -1,0 +1,400 @@
+2025-11-09 21:55:18.325 | INFO     | __main__:main:359 | 
+
+
+2025-11-09 21:55:18.325 | INFO     | __main__:main:360 | 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 
+2025-11-09 21:55:18.326 | INFO     | __main__:main:361 | ICARE PRINCIPAL - FULL INTEGRATION DEMO
+2025-11-09 21:55:18.326 | INFO     | __main__:main:362 | Multi-Agent Hierarchical System with A2A and MCP
+2025-11-09 21:55:18.326 | INFO     | __main__:main:363 | 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 
+2025-11-09 21:55:18.328 | INFO     | __main__:main:364 | 
+
+2025-11-09 21:55:18.328 | INFO     | __main__:demo_highway_scenario:69 | ================================================================================
+2025-11-09 21:55:18.328 | INFO     | __main__:demo_highway_scenario:70 | DEMO: Highway Lane Change with A2A Communication
+2025-11-09 21:55:18.329 | INFO     | __main__:demo_highway_scenario:71 | ================================================================================
+2025-11-09 21:55:18.329 | INFO     | icare_principal.parent_agents.highway_parent_a2a:__init__:141 | Highway Parent Agent 100 initialized
+2025-11-09 21:55:18.330 | INFO     | icare_principal.child_agents.tracking_child:__init__:62 | TrackingChildAgent 1001 initialized
+2025-11-09 21:55:18.330 | INFO     | icare_principal.child_agents.planning_child:__init__:60 | PlanningChildAgent 1002 initialized
+2025-11-09 21:55:18.330 | INFO     | icare_principal.child_agents.control_child:__init__:60 | ControlChildAgent 1003 initialized
+2025-11-09 21:55:18.330 | INFO     | icare_principal.parent_agents.highway_parent_a2a:start:150 | Highway Parent starting...
+2025-11-09 21:55:18.330 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 100 subscribed to topic principal_commands
+2025-11-09 21:55:18.331 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 100 subscribed to topic child_results
+2025-11-09 21:55:18.331 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1001 subscribed to topic task_assignments
+2025-11-09 21:55:18.331 | INFO     | icare_principal.child_agents.tracking_child:start:75 | TrackingChildAgent 1001 started
+2025-11-09 21:55:18.332 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1002 subscribed to topic task_assignments
+2025-11-09 21:55:18.334 | INFO     | icare_principal.child_agents.planning_child:start:70 | PlanningChildAgent 1002 started
+2025-11-09 21:55:18.334 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1003 subscribed to topic task_assignments
+2025-11-09 21:55:18.335 | INFO     | icare_principal.child_agents.control_child:start:70 | ControlChildAgent 1003 started
+2025-11-09 21:55:18.335 | INFO     | __main__:demo_highway_scenario:94 | ✅ Highway Parent Agent started and subscribed to A2A bus
+2025-11-09 21:55:18.335 | INFO     | __main__:demo_highway_scenario:95 | ✅ Child agents started: Tracking (1001), Planning (1002), Control (1003)
+2025-11-09 21:55:19.340 | INFO     | __main__:demo_highway_scenario:101 | 
+📨 Principal: Sending lane change command to Highway Parent...
+2025-11-09 21:55:19.341 | INFO     | __main__:demo_highway_scenario:136 | ✅ Command published to A2A bus
+2025-11-09 21:55:19.341 | INFO     | __main__:demo_highway_scenario:139 | 
+⏳ Waiting for Highway Parent to assign tasks to children...
+2025-11-09 21:55:19.342 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 1
+2025-11-09 21:55:19.342 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:19.343 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=1, plan=2, control=3
+2025-11-09 21:55:19.343 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 1 from parent 100
+2025-11-09 21:55:19.344 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:19.344 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 2
+2025-11-09 21:55:19.344 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:19.345 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 3
+2025-11-09 21:55:19.345 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:19.546 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:19.547 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 3
+2025-11-09 21:55:19.547 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 3 completed by child 1003
+2025-11-09 21:55:19.656 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:19.656 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 1 (success=True, exec_time=312.6ms)
+2025-11-09 21:55:19.657 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 1 completed by child 1001
+2025-11-09 21:55:19.751 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:19.751 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 2
+2025-11-09 21:55:19.752 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 2 completed by child 1002
+2025-11-09 21:55:21.347 | INFO     | __main__:demo_highway_scenario:144 | 
+📊 Highway Parent Statistics:
+2025-11-09 21:55:21.347 | INFO     | __main__:demo_highway_scenario:145 |    Commands Received: 1
+2025-11-09 21:55:21.347 | INFO     | __main__:demo_highway_scenario:146 |    Tasks Assigned: 3
+2025-11-09 21:55:21.348 | INFO     | __main__:demo_highway_scenario:147 |    Active Children: 3
+2025-11-09 21:55:21.348 | INFO     | __main__:demo_highway_scenario:148 |    Pending Tasks: 0
+2025-11-09 21:55:21.348 | INFO     | __main__:demo_highway_scenario:151 | 
+👥 Child Agent Statistics:
+2025-11-09 21:55:21.349 | INFO     | __main__:demo_highway_scenario:152 |    Tracking Child: {'agent_id': 1001, 'agent_type': 'tracking_child', 'parent_id': 100, 'active_tasks': 0, 'completed_tasks': 1, 'failed_tasks': 0, 'running': True}
+2025-11-09 21:55:21.349 | INFO     | __main__:demo_highway_scenario:153 |    Planning Child: {'agent_id': 1002, 'agent_type': 'planning_child', 'parent_id': 100, 'active_tasks': 0, 'completed_tasks': 1, 'failed_tasks': 0, 'running': True}
+2025-11-09 21:55:21.349 | INFO     | __main__:demo_highway_scenario:154 |    Control Child: {'agent_id': 1003, 'agent_type': 'control_child', 'parent_id': 100, 'active_tasks': 0, 'completed_tasks': 1, 'failed_tasks': 0, 'running': True}
+2025-11-09 21:55:21.350 | INFO     | __main__:demo_highway_scenario:158 | 
+📡 A2A Bus Statistics:
+2025-11-09 21:55:21.350 | INFO     | __main__:demo_highway_scenario:159 |    Messages Published: 9
+2025-11-09 21:55:21.350 | INFO     | __main__:demo_highway_scenario:160 |    Messages Delivered: 13
+2025-11-09 21:55:21.350 | INFO     | __main__:demo_highway_scenario:161 |    Messages Dropped: 0
+2025-11-09 21:55:21.351 | INFO     | __main__:demo_highway_scenario:164 | 
+⏳ Monitoring status reports and task execution...
+2025-11-09 21:55:26.360 | INFO     | icare_principal.parent_agents.highway_parent_a2a:stop:172 | Highway Parent stopping...
+2025-11-09 21:55:26.360 | INFO     | icare_principal.child_agents.tracking_child:stop:80 | TrackingChildAgent 1001 stopped
+2025-11-09 21:55:26.361 | INFO     | icare_principal.child_agents.planning_child:stop:75 | PlanningChildAgent 1002 stopped
+2025-11-09 21:55:26.361 | INFO     | icare_principal.child_agents.control_child:stop:75 | ControlChildAgent 1003 stopped
+2025-11-09 21:55:26.362 | INFO     | __main__:demo_highway_scenario:172 | 
+✅ All agents stopped
+2025-11-09 21:55:26.362 | INFO     | __main__:demo_highway_scenario:174 | 
+================================================================================
+2025-11-09 21:55:26.362 | INFO     | __main__:demo_highway_scenario:175 | DEMO COMPLETED
+2025-11-09 21:55:26.363 | INFO     | __main__:demo_highway_scenario:176 | ================================================================================
+2025-11-09 21:55:28.375 | INFO     | __main__:demo_scenario_switching:181 | ================================================================================
+2025-11-09 21:55:28.376 | INFO     | __main__:demo_scenario_switching:182 | DEMO: Multi-Scenario Switching with A2A
+2025-11-09 21:55:28.376 | INFO     | __main__:demo_scenario_switching:183 | ================================================================================
+2025-11-09 21:55:28.376 | INFO     | icare_principal.parent_agents.highway_parent_a2a:__init__:141 | Highway Parent Agent 100 initialized
+2025-11-09 21:55:28.377 | INFO     | icare_principal.child_agents.tracking_child:__init__:62 | TrackingChildAgent 1001 initialized
+2025-11-09 21:55:28.377 | INFO     | icare_principal.child_agents.planning_child:__init__:60 | PlanningChildAgent 1002 initialized
+2025-11-09 21:55:28.378 | INFO     | icare_principal.child_agents.control_child:__init__:60 | ControlChildAgent 1003 initialized
+2025-11-09 21:55:28.378 | INFO     | icare_principal.parent_agents.highway_parent_a2a:start:150 | Highway Parent starting...
+2025-11-09 21:55:28.379 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 100 subscribed to topic principal_commands
+2025-11-09 21:55:28.379 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 100 subscribed to topic child_results
+2025-11-09 21:55:28.380 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1001 subscribed to topic task_assignments
+2025-11-09 21:55:28.380 | INFO     | icare_principal.child_agents.tracking_child:start:75 | TrackingChildAgent 1001 started
+2025-11-09 21:55:28.380 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1002 subscribed to topic task_assignments
+2025-11-09 21:55:28.381 | INFO     | icare_principal.child_agents.planning_child:start:70 | PlanningChildAgent 1002 started
+2025-11-09 21:55:28.381 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1003 subscribed to topic task_assignments
+2025-11-09 21:55:28.381 | INFO     | icare_principal.child_agents.control_child:start:70 | ControlChildAgent 1003 started
+2025-11-09 21:55:28.382 | INFO     | __main__:demo_scenario_switching:202 | ✅ All parent and child agents started
+2025-11-09 21:55:29.386 | INFO     | __main__:demo_scenario_switching:206 | 
+🛣️  SCENARIO 1: Highway Cruise Control
+2025-11-09 21:55:29.387 | INFO     | __main__:demo_scenario_switching:233 |    ✅ Highway cruise command sent
+2025-11-09 21:55:29.387 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 1
+2025-11-09 21:55:29.387 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:29.388 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=1, plan=2, control=3
+2025-11-09 21:55:29.389 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 1 from parent 100
+2025-11-09 21:55:29.389 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:29.390 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 2
+2025-11-09 21:55:29.390 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 28.0 m/s
+2025-11-09 21:55:29.390 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 3
+2025-11-09 21:55:29.391 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:29.606 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:29.607 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 3
+2025-11-09 21:55:29.608 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 3 completed by child 1003
+2025-11-09 21:55:29.701 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:29.701 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 1 (success=True, exec_time=312.2ms)
+2025-11-09 21:55:29.702 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 1 completed by child 1001
+2025-11-09 21:55:29.796 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:29.796 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 2
+2025-11-09 21:55:29.797 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 2 completed by child 1002
+2025-11-09 21:55:32.389 | INFO     | __main__:demo_scenario_switching:237 | 
+📊 System Status after Highway scenario:
+2025-11-09 21:55:32.390 | INFO     | __main__:demo_scenario_switching:238 |    Highway Parent: {'agent_id': 100, 'scenario': 'HIGHWAY', 'active': True, 'active_children': 3, 'pending_tasks': 0, 'commands_received': 1, 'tasks_assigned': 3, 'tasks_completed': 3, 'tasks_failed': 0}
+2025-11-09 21:55:32.390 | INFO     | __main__:demo_scenario_switching:239 |    Tracking Child: {'agent_id': 1001, 'agent_type': 'tracking_child', 'parent_id': 100, 'active_tasks': 0, 'completed_tasks': 1, 'failed_tasks': 0, 'running': True}
+2025-11-09 21:55:32.391 | INFO     | __main__:demo_scenario_switching:240 |    Planning Child: {'agent_id': 1002, 'agent_type': 'planning_child', 'parent_id': 100, 'active_tasks': 0, 'completed_tasks': 1, 'failed_tasks': 0, 'running': True}
+2025-11-09 21:55:32.391 | INFO     | __main__:demo_scenario_switching:241 |    Control Child: {'agent_id': 1003, 'agent_type': 'control_child', 'parent_id': 100, 'active_tasks': 0, 'completed_tasks': 1, 'failed_tasks': 0, 'running': True}
+2025-11-09 21:55:32.392 | INFO     | __main__:demo_scenario_switching:242 |    A2A Bus: {'messages_published': 9, 'messages_delivered': 13, 'messages_dropped': 0, 'backpressure_events': 0, 'duplicate_messages': 0}
+2025-11-09 21:55:32.392 | INFO     | icare_principal.parent_agents.highway_parent_a2a:stop:172 | Highway Parent stopping...
+2025-11-09 21:55:32.393 | INFO     | icare_principal.child_agents.tracking_child:stop:80 | TrackingChildAgent 1001 stopped
+2025-11-09 21:55:32.393 | INFO     | icare_principal.child_agents.planning_child:stop:75 | PlanningChildAgent 1002 stopped
+2025-11-09 21:55:32.394 | INFO     | icare_principal.child_agents.control_child:stop:75 | ControlChildAgent 1003 stopped
+2025-11-09 21:55:32.394 | INFO     | __main__:demo_scenario_switching:249 | 
+✅ All agents stopped
+2025-11-09 21:55:32.394 | INFO     | __main__:demo_scenario_switching:251 | 
+================================================================================
+2025-11-09 21:55:32.395 | INFO     | __main__:demo_scenario_switching:252 | DEMO COMPLETED
+2025-11-09 21:55:32.395 | INFO     | __main__:demo_scenario_switching:253 | ================================================================================
+2025-11-09 21:55:34.397 | INFO     | __main__:demo_a2a_qos_monitoring:258 | ================================================================================
+2025-11-09 21:55:34.398 | INFO     | __main__:demo_a2a_qos_monitoring:259 | DEMO: A2A QoS Monitoring
+2025-11-09 21:55:34.398 | INFO     | __main__:demo_a2a_qos_monitoring:260 | ================================================================================
+2025-11-09 21:55:34.399 | INFO     | __main__:demo_a2a_qos_monitoring:265 | ✅ A2A Bus created with QoS monitoring enabled
+2025-11-09 21:55:34.399 | INFO     | icare_principal.parent_agents.highway_parent_a2a:__init__:141 | Highway Parent Agent 100 initialized
+2025-11-09 21:55:34.400 | INFO     | icare_principal.child_agents.tracking_child:__init__:62 | TrackingChildAgent 1001 initialized
+2025-11-09 21:55:34.400 | INFO     | icare_principal.child_agents.planning_child:__init__:60 | PlanningChildAgent 1002 initialized
+2025-11-09 21:55:34.401 | INFO     | icare_principal.child_agents.control_child:__init__:60 | ControlChildAgent 1003 initialized
+2025-11-09 21:55:34.401 | INFO     | icare_principal.parent_agents.highway_parent_a2a:start:150 | Highway Parent starting...
+2025-11-09 21:55:34.401 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 100 subscribed to topic principal_commands
+2025-11-09 21:55:34.402 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 100 subscribed to topic child_results
+2025-11-09 21:55:34.402 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1001 subscribed to topic task_assignments
+2025-11-09 21:55:34.402 | INFO     | icare_principal.child_agents.tracking_child:start:75 | TrackingChildAgent 1001 started
+2025-11-09 21:55:34.403 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1002 subscribed to topic task_assignments
+2025-11-09 21:55:34.403 | INFO     | icare_principal.child_agents.planning_child:start:70 | PlanningChildAgent 1002 started
+2025-11-09 21:55:34.404 | INFO     | icare_principal.libs.a2a.bus:subscribe:223 | Agent 1003 subscribed to topic task_assignments
+2025-11-09 21:55:34.404 | INFO     | icare_principal.child_agents.control_child:start:70 | ControlChildAgent 1003 started
+2025-11-09 21:55:34.405 | INFO     | __main__:demo_a2a_qos_monitoring:278 | ✅ Highway Parent and children started
+2025-11-09 21:55:35.409 | INFO     | __main__:demo_a2a_qos_monitoring:282 | 
+📨 Sending multiple commands to generate QoS data...
+2025-11-09 21:55:35.409 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 1
+2025-11-09 21:55:35.410 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:35.410 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=1, plan=2, control=3
+2025-11-09 21:55:35.410 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 1 from parent 100
+2025-11-09 21:55:35.411 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:35.411 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 2
+2025-11-09 21:55:35.411 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:35.412 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 3
+2025-11-09 21:55:35.412 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:35.519 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 2
+2025-11-09 21:55:35.519 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:35.520 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=4, plan=5, control=6
+2025-11-09 21:55:35.520 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 4 from parent 100
+2025-11-09 21:55:35.520 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:35.521 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 5
+2025-11-09 21:55:35.521 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:35.521 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 6
+2025-11-09 21:55:35.522 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:35.615 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:35.615 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 3
+2025-11-09 21:55:35.616 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 3 completed by child 1003
+2025-11-09 21:55:35.616 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 3
+2025-11-09 21:55:35.616 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:35.617 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=7, plan=8, control=9
+2025-11-09 21:55:35.617 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 7 from parent 100
+2025-11-09 21:55:35.618 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:35.618 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 8
+2025-11-09 21:55:35.618 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:35.618 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 9
+2025-11-09 21:55:35.619 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:35.726 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:35.726 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 1 (success=True, exec_time=315.1ms)
+2025-11-09 21:55:35.727 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:35.727 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 6
+2025-11-09 21:55:35.728 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 1 completed by child 1001
+2025-11-09 21:55:35.728 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 4
+2025-11-09 21:55:35.728 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:35.729 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=10, plan=11, control=12
+2025-11-09 21:55:35.729 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 6 completed by child 1003
+2025-11-09 21:55:35.729 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 10 from parent 100
+2025-11-09 21:55:35.730 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:35.730 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 11
+2025-11-09 21:55:35.730 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:35.731 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 12
+2025-11-09 21:55:35.731 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:35.821 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:35.822 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 2
+2025-11-09 21:55:35.822 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:35.823 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 9
+2025-11-09 21:55:35.823 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:35.824 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 4 (success=True, exec_time=303.6ms)
+2025-11-09 21:55:35.824 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 2 completed by child 1002
+2025-11-09 21:55:35.825 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 9 completed by child 1003
+2025-11-09 21:55:35.825 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 4 completed by child 1001
+2025-11-09 21:55:35.825 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 5
+2025-11-09 21:55:35.826 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:35.826 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=13, plan=14, control=15
+2025-11-09 21:55:35.826 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 13 from parent 100
+2025-11-09 21:55:35.827 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:35.827 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 14
+2025-11-09 21:55:35.827 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:35.828 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 15
+2025-11-09 21:55:35.828 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:35.932 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:35.932 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 7 (success=True, exec_time=314.0ms)
+2025-11-09 21:55:35.933 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:35.934 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 5
+2025-11-09 21:55:35.934 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:35.935 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 12
+2025-11-09 21:55:35.935 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 7 completed by child 1001
+2025-11-09 21:55:35.935 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 6
+2025-11-09 21:55:35.936 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:35.936 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=16, plan=17, control=18
+2025-11-09 21:55:35.936 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 5 completed by child 1002
+2025-11-09 21:55:35.937 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 12 completed by child 1003
+2025-11-09 21:55:35.937 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 16 from parent 100
+2025-11-09 21:55:35.938 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:35.938 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 17
+2025-11-09 21:55:35.938 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:35.939 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 18
+2025-11-09 21:55:35.939 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:36.026 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:36.027 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 8
+2025-11-09 21:55:36.027 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:36.028 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 15
+2025-11-09 21:55:36.028 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:36.029 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 10 (success=True, exec_time=298.0ms)
+2025-11-09 21:55:36.029 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 8 completed by child 1002
+2025-11-09 21:55:36.029 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 15 completed by child 1003
+2025-11-09 21:55:36.030 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 10 completed by child 1001
+2025-11-09 21:55:36.030 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 7
+2025-11-09 21:55:36.030 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:36.031 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=19, plan=20, control=21
+2025-11-09 21:55:36.031 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 19 from parent 100
+2025-11-09 21:55:36.031 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:36.032 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 20
+2025-11-09 21:55:36.032 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:36.033 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 21
+2025-11-09 21:55:36.033 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:36.121 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:36.121 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 13 (success=True, exec_time=293.5ms)
+2025-11-09 21:55:36.122 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:36.122 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 11
+2025-11-09 21:55:36.123 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 13 completed by child 1001
+2025-11-09 21:55:36.123 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 8
+2025-11-09 21:55:36.123 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:36.124 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=22, plan=23, control=24
+2025-11-09 21:55:36.124 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 11 completed by child 1002
+2025-11-09 21:55:36.125 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 22 from parent 100
+2025-11-09 21:55:36.125 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:36.125 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 23
+2025-11-09 21:55:36.125 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:36.126 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 24
+2025-11-09 21:55:36.126 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:36.167 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:36.168 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 18
+2025-11-09 21:55:36.168 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 18 completed by child 1003
+2025-11-09 21:55:36.231 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:36.232 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 14
+2025-11-09 21:55:36.232 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:36.233 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 16 (success=True, exec_time=294.9ms)
+2025-11-09 21:55:36.233 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:36.234 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 21
+2025-11-09 21:55:36.234 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 9
+2025-11-09 21:55:36.234 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:36.235 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=25, plan=26, control=27
+2025-11-09 21:55:36.235 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 14 completed by child 1002
+2025-11-09 21:55:36.236 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 16 completed by child 1001
+2025-11-09 21:55:36.236 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 21 completed by child 1003
+2025-11-09 21:55:36.237 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 25 from parent 100
+2025-11-09 21:55:36.237 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:36.238 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 26
+2025-11-09 21:55:36.238 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:36.238 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 27
+2025-11-09 21:55:36.239 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:36.325 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:36.325 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 24
+2025-11-09 21:55:36.325 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:36.326 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 19 (success=True, exec_time=295.4ms)
+2025-11-09 21:55:36.326 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:36.327 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 17
+2025-11-09 21:55:36.328 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 24 completed by child 1003
+2025-11-09 21:55:36.328 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 19 completed by child 1001
+2025-11-09 21:55:36.329 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_principal_command:191 | Highway Parent received command 10
+2025-11-09 21:55:36.329 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:206 | Executing highway scenario
+2025-11-09 21:55:36.329 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_execute_highway_scenario:251 | Highway scenario tasks assigned: track=28, plan=29, control=30
+2025-11-09 21:55:36.330 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 17 completed by child 1002
+2025-11-09 21:55:36.330 | INFO     | icare_principal.child_agents.tracking_child:_handle_task_assignment:98 | TrackingChild 1001: Received task 28 from parent 100
+2025-11-09 21:55:36.330 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:127 | TrackingChild 1001: Tracking vehicles within 100m of ego at (0.0, 0.0)
+2025-11-09 21:55:36.331 | INFO     | icare_principal.child_agents.planning_child:_handle_task_assignment:90 | PlanningChild 1002: Received task 29
+2025-11-09 21:55:36.331 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:114 | PlanningChild 1002: Planning trajectory to lane 2 at 30.0 m/s
+2025-11-09 21:55:36.331 | INFO     | icare_principal.child_agents.control_child:_handle_task_assignment:90 | ControlChild 1003: Received task 30
+2025-11-09 21:55:36.332 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:114 | ControlChild 1003: Executing control mode='highway_cruise'
+2025-11-09 21:55:36.435 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:36.435 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 22 (success=True, exec_time=310.1ms)
+2025-11-09 21:55:36.436 | INFO     | __main__:demo_a2a_qos_monitoring:320 | ✅ Commands sent
+2025-11-09 21:55:36.436 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:36.437 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 20
+2025-11-09 21:55:36.437 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:36.437 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 27
+2025-11-09 21:55:36.438 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 22 completed by child 1001
+2025-11-09 21:55:36.438 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 20 completed by child 1002
+2025-11-09 21:55:36.438 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 27 completed by child 1003
+2025-11-09 21:55:36.529 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:36.529 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 23
+2025-11-09 21:55:36.530 | INFO     | icare_principal.child_agents.control_child:_execute_control_task:142 | ControlChild 1003: Executed 10 control steps
+2025-11-09 21:55:36.530 | INFO     | icare_principal.child_agents.control_child:_send_task_result:207 | ControlChild 1003: Sent result for task 30
+2025-11-09 21:55:36.530 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 23 completed by child 1002
+2025-11-09 21:55:36.531 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 30 completed by child 1003
+2025-11-09 21:55:36.561 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:36.561 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 25 (success=True, exec_time=324.2ms)
+2025-11-09 21:55:36.562 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 25 completed by child 1001
+2025-11-09 21:55:36.656 | INFO     | icare_principal.child_agents.tracking_child:_execute_tracking_task:164 | TrackingChild 1001: Tracked 2 vehicles
+2025-11-09 21:55:36.656 | INFO     | icare_principal.child_agents.tracking_child:_send_task_result:235 | TrackingChild 1001: Sent result for task 28 (success=True, exec_time=325.7ms)
+2025-11-09 21:55:36.657 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:36.658 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 26
+2025-11-09 21:55:36.658 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 28 completed by child 1001
+2025-11-09 21:55:36.659 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 26 completed by child 1002
+2025-11-09 21:55:36.734 | INFO     | icare_principal.child_agents.planning_child:_execute_planning_task:146 | PlanningChild 1002: Planned 50 waypoints
+2025-11-09 21:55:36.734 | INFO     | icare_principal.child_agents.planning_child:_send_task_result:211 | PlanningChild 1002: Sent result for task 29
+2025-11-09 21:55:36.735 | INFO     | icare_principal.parent_agents.highway_parent_a2a:_handle_child_result:326 | Highway task 29 completed by child 1002
+2025-11-09 21:55:38.441 | INFO     | __main__:demo_a2a_qos_monitoring:324 | 
+📊 QoS Metrics:
+2025-11-09 21:55:38.441 | INFO     | __main__:demo_a2a_qos_monitoring:328 |    Agent 100:
+2025-11-09 21:55:38.442 | INFO     | __main__:demo_a2a_qos_monitoring:329 |       Avg RTT: 0.00 ms
+2025-11-09 21:55:38.442 | INFO     | __main__:demo_a2a_qos_monitoring:330 |       Avg Loss: 0.00%
+2025-11-09 21:55:38.443 | INFO     | __main__:demo_a2a_qos_monitoring:331 |       Avg Jitter: 0.00 ms
+2025-11-09 21:55:38.443 | INFO     | __main__:demo_a2a_qos_monitoring:332 |       Max RTT: 0.00 ms
+2025-11-09 21:55:38.444 | INFO     | __main__:demo_a2a_qos_monitoring:333 |       Samples: 32
+2025-11-09 21:55:38.444 | INFO     | __main__:demo_a2a_qos_monitoring:328 |    Agent 1:
+2025-11-09 21:55:38.444 | INFO     | __main__:demo_a2a_qos_monitoring:329 |       Avg RTT: 32.50 ms
+2025-11-09 21:55:38.445 | INFO     | __main__:demo_a2a_qos_monitoring:330 |       Avg Loss: 4.50%
+2025-11-09 21:55:38.445 | INFO     | __main__:demo_a2a_qos_monitoring:331 |       Avg Jitter: 14.00 ms
+2025-11-09 21:55:38.446 | INFO     | __main__:demo_a2a_qos_monitoring:332 |       Max RTT: 55.00 ms
+2025-11-09 21:55:38.446 | INFO     | __main__:demo_a2a_qos_monitoring:333 |       Samples: 10
+2025-11-09 21:55:38.446 | INFO     | __main__:demo_a2a_qos_monitoring:328 |    Agent 1003:
+2025-11-09 21:55:38.447 | INFO     | __main__:demo_a2a_qos_monitoring:329 |       Avg RTT: 0.00 ms
+2025-11-09 21:55:38.447 | INFO     | __main__:demo_a2a_qos_monitoring:330 |       Avg Loss: 0.00%
+2025-11-09 21:55:38.447 | INFO     | __main__:demo_a2a_qos_monitoring:331 |       Avg Jitter: 0.00 ms
+2025-11-09 21:55:38.447 | INFO     | __main__:demo_a2a_qos_monitoring:332 |       Max RTT: 0.00 ms
+2025-11-09 21:55:38.447 | INFO     | __main__:demo_a2a_qos_monitoring:333 |       Samples: 10
+2025-11-09 21:55:38.447 | INFO     | __main__:demo_a2a_qos_monitoring:328 |    Agent 1001:
+2025-11-09 21:55:38.449 | INFO     | __main__:demo_a2a_qos_monitoring:329 |       Avg RTT: 0.00 ms
+2025-11-09 21:55:38.449 | INFO     | __main__:demo_a2a_qos_monitoring:330 |       Avg Loss: 0.00%
+2025-11-09 21:55:38.449 | INFO     | __main__:demo_a2a_qos_monitoring:331 |       Avg Jitter: 0.00 ms
+2025-11-09 21:55:38.449 | INFO     | __main__:demo_a2a_qos_monitoring:332 |       Max RTT: 0.00 ms
+2025-11-09 21:55:38.449 | INFO     | __main__:demo_a2a_qos_monitoring:333 |       Samples: 10
+2025-11-09 21:55:38.449 | INFO     | __main__:demo_a2a_qos_monitoring:328 |    Agent 1002:
+2025-11-09 21:55:38.449 | INFO     | __main__:demo_a2a_qos_monitoring:329 |       Avg RTT: 0.00 ms
+2025-11-09 21:55:38.450 | INFO     | __main__:demo_a2a_qos_monitoring:330 |       Avg Loss: 0.00%
+2025-11-09 21:55:38.450 | INFO     | __main__:demo_a2a_qos_monitoring:331 |       Avg Jitter: 0.00 ms
+2025-11-09 21:55:38.450 | INFO     | __main__:demo_a2a_qos_monitoring:332 |       Max RTT: 0.00 ms
+2025-11-09 21:55:38.452 | INFO     | __main__:demo_a2a_qos_monitoring:333 |       Samples: 10
+2025-11-09 21:55:38.452 | INFO     | icare_principal.parent_agents.highway_parent_a2a:stop:172 | Highway Parent stopping...
+2025-11-09 21:55:38.452 | INFO     | icare_principal.child_agents.tracking_child:stop:80 | TrackingChildAgent 1001 stopped
+2025-11-09 21:55:38.452 | INFO     | icare_principal.child_agents.planning_child:stop:75 | PlanningChildAgent 1002 stopped
+2025-11-09 21:55:38.452 | INFO     | icare_principal.child_agents.control_child:stop:75 | ControlChildAgent 1003 stopped
+2025-11-09 21:55:38.452 | INFO     | __main__:demo_a2a_qos_monitoring:350 | 
+✅ Demo completed
+2025-11-09 21:55:38.452 | INFO     | __main__:demo_a2a_qos_monitoring:352 | 
+================================================================================
+2025-11-09 21:55:38.452 | INFO     | __main__:demo_a2a_qos_monitoring:353 | DEMO COMPLETED
+2025-11-09 21:55:38.453 | INFO     | __main__:demo_a2a_qos_monitoring:354 | ================================================================================
+2025-11-09 21:55:38.453 | INFO     | __main__:main:377 | 
+
+
+2025-11-09 21:55:38.453 | INFO     | __main__:main:378 | 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 
+2025-11-09 21:55:38.453 | INFO     | __main__:main:379 | ALL DEMOS COMPLETED SUCCESSFULLY!
+2025-11-09 21:55:38.455 | INFO     | __main__:main:380 | 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 🎉 
+2025-11-09 21:55:38.455 | INFO     | __main__:main:381 | 
+
+2025-11-09 21:55:38.455 | INFO     | __main__:main:382 | Key Features Demonstrated:
+2025-11-09 21:55:38.455 | INFO     | __main__:main:383 |   ✅ Hierarchical agent communication (Principal → Parent → Child)
+2025-11-09 21:55:38.455 | INFO     | __main__:main:384 |   ✅ A2A bus pub/sub messaging
+2025-11-09 21:55:38.455 | INFO     | __main__:main:385 |   ✅ QoS monitoring and metrics
+2025-11-09 21:55:38.455 | INFO     | __main__:main:386 |   ✅ Task assignment and result handling
+2025-11-09 21:55:38.455 | INFO     | __main__:main:387 |   ✅ Status reporting and coordination
+2025-11-09 21:55:38.457 | INFO     | __main__:main:388 |   ✅ Scenario switching (Highway, Urban, Emergency)
+2025-11-09 21:55:38.457 | INFO     | __main__:main:389 | 
+
+2025-11-09 21:55:38.457 | INFO     | __main__:main:390 | Next Steps:
+2025-11-09 21:55:38.457 | INFO     | __main__:main:391 |   • Add MCP simulator integration for real vehicle dynamics
+2025-11-09 21:55:38.457 | INFO     | __main__:main:392 |   • Implement remaining parent agents (Urban, Emergency)
+2025-11-09 21:55:38.457 | INFO     | __main__:main:393 |   • Create child agent implementations with MCP tools
+2025-11-09 21:55:38.457 | INFO     | __main__:main:394 |   • Add ADK web interface integration
+2025-11-09 21:55:38.457 | INFO     | __main__:main:395 | 
+

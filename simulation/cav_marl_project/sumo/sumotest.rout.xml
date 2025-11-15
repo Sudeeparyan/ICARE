@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="cav" accel="3.0" decel="6.0" sigma="0.2" length="5.0" minGap="2.0" maxSpeed="35.00"/>
+    <vType id="hdv" accel="2.0" decel="4.5" sigma="0.6" length="5.0" minGap="2.5" maxSpeed="33.33"/>
+
+    <route id="main_route" edges="e16"/>
+
+    <vehicle id="demoLeader" type="cav" route="main_route" depart="0" departLane="1" departPos="50" departSpeed="15"/>
+    <vehicle id="demoFollower" type="cav" route="main_route" depart="0" departLane="0" departPos="10" departSpeed="15"/>
+</routes>

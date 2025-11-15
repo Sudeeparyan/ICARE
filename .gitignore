@@ -1,0 +1,7 @@
+.venv
+.env
+.env.example
+AI_Instructions
+extra-files
+referance_files
+copy

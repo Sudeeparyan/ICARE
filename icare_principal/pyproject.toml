@@ -1,0 +1,66 @@
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "icare-principal"
+version = "0.1.0"
+description = "ICARE Principal - Hierarchical Multi-Agent System for Autonomous Driving"
+readme = "README.md"
+authors = ["ICARE Team <icare@example.com>"]
+license = "MIT"
+packages = [{include = "icare_principal"}]
+
+[tool.poetry.dependencies]
+python = ">=3.11"
+google-genai = ">=1.0.0"
+pydantic = ">=2.5.0"
+pydantic-settings = ">=2.1.0"
+httpx = ">=0.25.0"
+fastapi = ">=0.104.0"
+uvicorn = {extras = ["standard"], version = ">=0.24.0"}
+protobuf = ">=4.25.0"
+PyNaCl = ">=1.5.0"
+numpy = ">=1.24.0"
+scipy = ">=1.11.0"
+osqp = ">=0.6.3"
+loguru = ">=0.7.0"
+opentelemetry-api = ">=1.21.0"
+opentelemetry-sdk = ">=1.21.0"
+opentelemetry-exporter-otlp = ">=1.21.0"
+pyyaml = ">=6.0.1"
+msgpack = ">=1.0.7"
+python-dotenv = ">=1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=7.4.0"
+pytest-asyncio = ">=0.21.0"
+pytest-cov = ">=4.1.0"
+hypothesis = ">=6.92.0"
+ruff = ">=0.1.0"
+mypy = ">=1.7.0"
+types-PyYAML = "*"
+types-protobuf = "*"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "C4", "SIM", "TCH"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = false
+warn_return_any = true
+warn_unused_configs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "--cov=icare_principal --cov-report=term-missing --cov-report=html"
+
+[tool.coverage.run]
+source = ["icare_principal"]
+omit = ["*/tests/*", "*/__pycache__/*"]
